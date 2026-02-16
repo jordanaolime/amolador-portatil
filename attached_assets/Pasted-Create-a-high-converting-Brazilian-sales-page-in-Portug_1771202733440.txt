@@ -1,0 +1,136 @@
+Create a high-converting Brazilian sales page (in Portuguese – Brazil) for a physical product called:
+
+AMOLADOR PORTÁTIL ELÉTRICO
+
+IMPORTANT:
+- The entire page content MUST be written in Portuguese (Brazil).
+- The instructions to you are in English, but the page copy must be 100% in Brazilian Portuguese.
+- This page is focused on extremely high conversion.
+- The main selling point is: PAGAMENTO SOMENTE NA ENTREGA.
+- Emphasize “Pague só na entrega” throughout the entire page.
+- Price must be clearly shown as: R$ 67,90
+- All “Comprar Agora” buttons MUST redirect to:
+https://app.coinzz.com.br/checkout/amolador-portatil-eletrico-79gzw-0
+
+This is VERY IMPORTANT:
+Every CTA button must link to:
+https://app.coinzz.com.br/checkout/amolador-portatil-eletrico-79gzw-0
+
+STRUCTURE THE PAGE LIKE THIS:
+
+1) Strong Header Section (Above the Fold)
+- Big bold headline focused on solving the pain:
+  Example angle: “Suas facas não cortam mais nada?”
+- Subheadline reinforcing transformation.
+- Highlight badge saying:
+  “🔥 PAGUE SOMENTE NA ENTREGA”
+- Price: R$ 67,90
+- Main CTA button: “COMPRAR AGORA E PAGAR NA ENTREGA”
+  (linked to the checkout URL)
+
+2) Problem Section
+Talk about:
+- Facas cegas
+- Perigo de usar faca sem corte
+- Frustração na cozinha
+- Dinheiro jogado fora comprando facas novas
+
+Make it emotional and relatable.
+
+3) Solution Section
+Introduce the product as:
+- Amolador Portátil Elétrico
+- Fácil de usar
+- Afia em segundos
+- Seguro
+- Compacto
+- Ideal para cozinha, churrasco, uso doméstico
+
+Make it simple and powerful.
+
+4) Demonstration Section
+- Tell Replit to use the images I uploaded.
+- Show before and after.
+- Mention visual proof.
+- Create short persuasive captions below images.
+
+5) Benefits Section (Bullet Points)
+Examples:
+- Afia em segundos
+- Não precisa de força
+- Evita acidentes
+- Economiza dinheiro
+- Portátil e prático
+- Resultado profissional em casa
+
+6) Social Proof Section
+Create 5 realistic Brazilian testimonials.
+Include:
+- First name
+- City
+- Short, natural testimonial
+Mention how they loved paying only when product arrived.
+
+7) Offer Section (Very Aggressive)
+Strong urgency language.
+Reinforce multiple times:
+- Pague somente na entrega
+- Você só paga quando o produto chegar na sua casa
+- Sem risco
+- Sem pagamento antecipado
+- Segurança total
+
+Repeat price:
+R$ 67,90
+
+Add CTA button again:
+“QUERO O MEU E PAGAR NA ENTREGA”
+(Link to checkout URL)
+
+8) Guarantee Section
+Even though payment is on delivery, reinforce:
+- Produto testado
+- Satisfação garantida
+- Atendimento no Brasil
+
+9) FAQ Section
+Include objections:
+- Como funciona o pagamento na entrega?
+- Em quanto tempo recebo?
+- É seguro?
+- Serve para qualquer faca?
+- Como usar?
+
+Answer clearly and persuasively.
+
+10) Final Closing Section
+Very strong emotional close.
+Talk about:
+- Não jogue mais dinheiro fora
+- Não sofra mais com faca cega
+- Transforme sua cozinha hoje
+- Pague somente quando receber
+
+Final big CTA button:
+“COMPRAR AGORA – PAGAR SOMENTE NA ENTREGA”
+(Link to checkout URL)
+
+Design Instructions:
+- Modern, clean, mobile-first layout.
+- Strong contrast CTA buttons.
+- Highlight “PAGUE NA ENTREGA” visually (badges, boxes, highlight colors).
+- Use persuasive formatting (bold text, icons, sections well spaced).
+- Optimize for mobile performance.
+- Create smooth scroll sections.
+- Add subtle urgency (estoque limitado / alta demanda).
+
+IMPORTANT:
+Every CTA button MUST redirect to:
+https://app.coinzz.com.br/checkout/amolador-portatil-eletrico-79gzw-0
+
+The price shown must always be:
+R$ 67,90
+
+Make this page conversion-focused, aggressive, emotionally persuasive, and optimized to sell millions per month in Brazil.
+
+Do not write explanations. Output only the complete HTML + CSS ready-to-publish sales page.
